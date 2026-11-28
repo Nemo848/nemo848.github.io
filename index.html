@@ -59,6 +59,15 @@
   ul.plain { list-style: none; padding: 0; margin: 0; }
   ul.plain li { padding: 0.9rem 0; border-top: 1px solid var(--line); }
   ul.plain li:last-child { border-bottom: 1px solid var(--line); }
+  figure { margin: 0 0 1rem; }
+  img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+  ul.built { margin: 0 0 1rem; padding-left: 1.25rem; max-width: 38rem; }
+  ul.built li { margin-bottom: 0.4rem; }
+  h4 { font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif; font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem; }
+  .build { display: grid; grid-template-columns: minmax(0, 14rem) 1fr; gap: 1.5rem; align-items: start; padding: 1.25rem 0; border-top: 1px solid var(--line); }
+  .build:first-of-type { margin-top: 1rem; }
+  .build ul.built { margin-bottom: 0; }
+  @media (max-width: 40rem) { .build { grid-template-columns: 1fr; } .build img { max-width: 20rem; } }
   footer { margin-top: 4rem; color: var(--muted); font-size: 0.95rem; }
 </style>
 </head>
@@ -69,8 +78,8 @@
     <p class="lede">High school student building toward a career in computer hardware engineering. I learn by building real circuits, writing the code that runs on them, and documenting everything publicly.</p>
     <p class="intro-links">
       <a href="mailto:niamsavaliya@gmail.com">niamsavaliya@gmail.com</a>
-      <a href="GITHUB_PROFILE_LINK">GitHub</a>
-      <a href="HACKADAY_PROFILE_LINK">Hackaday</a>
+      <a href="https://github.com/Nemo848">GitHub</a>
+      <a href="https://hackaday.io/nemo.s4">Hackaday</a>
     </p>
   </header>
 
@@ -78,19 +87,59 @@
     <h2>Projects</h2>
 
     <article class="item">
-      <h3>ESP32 data logging</h3>
-      <p class="meta">Started MONTH YEAR. Ongoing.</p>
-      <p>A data logger built on an ESP32 microcontroller. I document the build as I go, with photos and wiring notes on Hackaday and the full source code on GitHub.</p>
+      <h3>ESP32 hardware journey</h3>
+      <p class="meta">Started August 2026. Ongoing, with 8 build logs so far.</p>
+      <p>I am teaching myself embedded systems from zero on an ESP32, following Paul McWhorter’s Arduino series and then branching into my own designs. Every build is logged with photos, a write-up of what went wrong, and code on GitHub.</p>
+      <div class="build">
+        <img src="pot-dimmer.jpg" alt="ESP32 on a breadboard wired to a potentiometer, resistor, and blue LED" width="1000" height="1333" loading="lazy">
+        <div>
+          <h4>Potentiometer LED dimmer</h4>
+          <p>Turning a potentiometer changes the brightness of a blue LED. The ESP32 reads the knob’s voltage as a number from 0 to 4095, and my code scales it down to the 0 to 255 range the LED accepts. Values print to the Serial Monitor so I can watch them.</p>
+          <ul class="built">
+            <li>The ESP32 reads analog values from 0 to 4095, while an Arduino Uno reads 0 to 1023.</li>
+            <li>My first version assumed the Uno’s range, so the dimming was not smooth. I spotted it in the Serial Monitor and fixed the math.</li>
+            <li>A short delay makes the dimming smoother.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="build">
+        <img src="multi-led.png" alt="Row of green LEDs wired to an ESP32 on a breadboard with black jumper wires" width="360" height="203" loading="lazy">
+        <div>
+          <h4>Multi-LED pattern</h4>
+          <p>Several LEDs run a pattern together on the ESP32. I branched off the course and designed the pattern myself.</p>
+          <ul class="built">
+            <li>A single delay can’t drive a pattern like this, so each LED gets its own variables for timing.</li>
+            <li>How to connect the ground jumper wires properly.</li>
+            <li>More components means more connections, which is good practice for bigger projects.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="build">
+        <img src="for-loops.jpg" alt="ESP32 on a breadboard wired to a yellow LED and a red LED, each with a resistor" width="1000" height="1333" loading="lazy">
+        <div>
+          <h4>For loops: two blinking LEDs</h4>
+          <p>Two for loops blink a yellow LED twice and a red LED three times, 500 ms on and 500 ms off. Each loop does the repeating, so I don’t copy and paste on, off, and delay lines.</p>
+          <ul class="built">
+            <li>A for loop has a start, a condition, and an increment.</li>
+            <li>Putting pins, counts, and times in variables makes code easy to change.</li>
+            <li>Two LEDs on two pins can each have their own blink pattern.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p>I have also logged an SOS Morse code blink, a two-LED PWM brightness comparison, a potentiometer voltage reader, a potentiometer-controlled LED, and Serial Monitor input that sets the number of blinks.</p>
       <p class="links">
-        <a href="HACKADAY_PROJECT_LINK">Build photos on Hackaday</a>
-        <a href="GITHUB_REPO_LINK">Code on GitHub</a>
+        <a href="https://hackaday.io/project/206511-esp32-hardware-journey">Build logs and photos on Hackaday</a>
+        <a href="https://github.com/Nemo848/esp32-arduino-log-from0">Code on GitHub</a>
       </p>
     </article>
 
     <article class="item">
       <h3>Robotics team leader</h3>
       <p class="meta">Competing in 2 competitions this season.</p>
-      <p>I lead my school’s robotics team, coordinating the build and keeping the engineering notebook. We are competing in COMPETITION ONE and COMPETITION TWO.</p>
+      <p>I lead my school’s robotics team, coordinating the build and keeping the engineering notebook.</p>
     </article>
 
     <article class="item">
