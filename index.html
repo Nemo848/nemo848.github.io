@@ -1,36 +1,120 @@
 <h1>
-Niam Savaliya
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niam Savaliya | Computer Hardware Engineering</title>
+<meta name="description" content="Portfolio of Niam Savaliya: ESP32 data logging, robotics team leadership, and engineering certifications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f2f4f1;
+    --ink: #16202a;
+    --muted: #55626b;
+    --line: #cbd3cc;
+    --accent: #0e6b4f;
+    --grid: rgba(14, 107, 79, 0.09);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #11181c;
+      --ink: #e8eee9;
+      --muted: #9aa8a0;
+      --line: #2b3a36;
+      --accent: #4fc79a;
+      --grid: rgba(79, 199, 154, 0.08);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 28px 28px;
+    color: var(--ink);
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 4rem 1.5rem 5rem; }
+  h1, h2, h3 { font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif; line-height: 1.15; margin: 0; }
+  h1 { font-size: clamp(2.8rem, 9vw, 5rem); font-weight: 700; letter-spacing: -0.03em; }
+  h2 { font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem; }
+  h3 { font-size: 1.2rem; font-weight: 500; }
+  p { margin: 0 0 1rem; max-width: 38rem; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .lede { font-size: 1.3rem; margin-top: 1.5rem; }
+  .intro-links { margin-top: 1.5rem; display: flex; gap: 1.5rem; flex-wrap: wrap; }
+  section { margin-top: 4rem; }
+  .item { padding: 1.5rem 0; border-top: 1px solid var(--line); }
+  .item:last-child { border-bottom: 1px solid var(--line); }
+  .meta { color: var(--muted); font-size: 0.95rem; margin: 0.25rem 0 0.75rem; }
+  .links { display: flex; gap: 1.25rem; flex-wrap: wrap; margin: 0; }
+  ul.plain { list-style: none; padding: 0; margin: 0; }
+  ul.plain li { padding: 0.9rem 0; border-top: 1px solid var(--line); }
+  ul.plain li:last-child { border-bottom: 1px solid var(--line); }
+  footer { margin-top: 4rem; color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Niam Savaliya</h1>
+    <p class="lede">High school student building toward a career in computer hardware engineering. I learn by building real circuits, writing the code that runs on them, and documenting everything publicly.</p>
+    <p class="intro-links">
+      <a href="mailto:niamsavaliya@gmail.com">niamsavaliya@gmail.com</a>
+      <a href="GITHUB_PROFILE_LINK">GitHub</a>
+      <a href="HACKADAY_PROFILE_LINK">Hackaday</a>
+    </p>
+  </header>
 
-High school student building toward a career in computer hardware engineering. I learn by building real circuits, writing the code that runs on them, and documenting everything publicly.
+  <section id="projects">
+    <h2>Projects</h2>
 
-niamsavaliya@gmail.com
-GitHub
-Hackaday
-Projects
-ESP32 data logging
+    <article class="item">
+      <h3>ESP32 data logging</h3>
+      <p class="meta">Started MONTH YEAR. Ongoing.</p>
+      <p>A data logger built on an ESP32 microcontroller. I document the build as I go, with photos and wiring notes on Hackaday and the full source code on GitHub.</p>
+      <p class="links">
+        <a href="HACKADAY_PROJECT_LINK">Build photos on Hackaday</a>
+        <a href="GITHUB_REPO_LINK">Code on GitHub</a>
+      </p>
+    </article>
 
-Started MONTH YEAR. Ongoing.
+    <article class="item">
+      <h3>Robotics team leader</h3>
+      <p class="meta">Competing in 2 competitions this season.</p>
+      <p>I lead my school’s robotics team, coordinating the build and keeping the engineering notebook. We are competing in COMPETITION ONE and COMPETITION TWO.</p>
+    </article>
 
-A data logger built on an ESP32 microcontroller. I document the build as I go, with photos and wiring notes on Hackaday and the full source code on GitHub.
+    <article class="item">
+      <h3>Wire cutter</h3>
+      <p class="meta">Planned next project.</p>
+      <p>A hardware project I am designing next. Details and progress will be posted here as I build it.</p>
+    </article>
+  </section>
 
-Build photos on Hackaday
-Code on GitHub
-Robotics team leader
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul class="plain">
+      <li>OSHA safety certification</li>
+      <li>NOCTI engineering certification</li>
+    </ul>
+  </section>
 
-Competing in 2 competitions this season.
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I am looking for internship and research opportunities in hardware engineering. Email me at <a href="mailto:niamsavaliya@gmail.com">niamsavaliya@gmail.com</a>.</p>
+  </section>
 
-I lead my school’s robotics team, coordinating the build and keeping the engineering notebook. We are competing in COMPETITION ONE and COMPETITION TWO.
-Wire cutter
-
-Planned next project.
-
-A hardware project I am designing next. Details and progress will be posted here as I build it.
-Certifications
-
-    OSHA safety certification
-    NOCTI engineering certification
-
-Contact
-
-I am looking for internship and research opportunities in hardware engineering. Email me at niamsavaliya@gmail.com.
-© 2026 Niam Savaliya</h1>
+  <footer>&copy; 2026 Niam Savaliya</footer>
+</main>
+</body>
+</html></h1>
